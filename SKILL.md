@@ -6,6 +6,11 @@ name: tt-author
 description: "TikTok作者数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "TikTok作者数据｜作者信息·作者主页·博主作品·按需取回"
+display_name_en: "TikTok Author"
+description_zh: "TikTok作者数据只读技能：关键词搜索按 --keyword 返回视频标题、发布时间、互动数与 author_id、author_nickname、author_follower_count，支持相关度与最多点赞排序及时间窗筛选；博主作品命令按 @用户名 或 sec_uid 取回公开作品列表；视频评论按视频链接或作品 ID 返回 user_nickname、user_sec_uid 等评论者字段。搜索没有「最新发布」排序，作品列表不含单独博主信息对象，粉丝数来自搜索结果。stdout 输出结构化 JSON，按需取回、不自动更新、不登录不发布。包月 Token 搜索与作品不超过 30 条、评论不超过 40 条，超出返回 PLAN_LIMIT（退出码 1，勿当网络错误同参重试）。触发词：TikTok作者数据、TikTok作者信息、TikTok博主主页、tiktok author data。"
+description_en: "Read-only TikTok author data skill: keyword search returns video titles, publish time, engagement metrics plus author_id, author_nickname and author_follower_count, with relevance/top-likes sorting and time-window filters; the post command fetches a creator's public post list by username or sec_uid; the comment command returns commenter fields such as user_nickname and user_sec_uid by video URL or post ID. Search has no latest-publish sort and the post list has no separate author-info object; follower counts come from search results. Outputs structured JSON to stdout, fetched on demand with no auto-refresh, no login and no publishing. Monthly plan limits: search and posts at most 30, comments at most 40; exceeding returns PLAN_LIMIT (exit code 1, do not retry with the same parameters as a network error). Triggers: TikTok author data, TikTok author info, TikTok creator profile."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
